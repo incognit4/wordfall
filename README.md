@@ -1,9 +1,13 @@
 # Wordfall
 
+[![make.fun · u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/incognit4/wordfall/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/incognit4/wordfall/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+
 Letters rain into a tower. Spell words out of them before the tower tops out.
 
 Wordfall is a small, complete word game in a single self-contained page — no
-network, no build step, no setup. Open `index.html` in any browser and play.
+network, no build step, no setup. Open `game/index.html` in any browser and play.
 
 ## The wordplay
 
@@ -39,14 +43,15 @@ next one. The game is a race between your vocabulary and the tower.
 ## Run it
 
 ```sh
-open index.html
+open game/index.html
 ```
 
-or serve the folder statically — the page makes no network requests at all.
+or serve the folder statically (`node serve.ts` serves `game/` on port 8080) —
+the page makes no network requests at all.
 
 ## Test it
 
-The page ships with a headless self-test: open `index.html?test=1` and it
+The page ships with a headless self-test: open `game/index.html?test=1` and it
 exercises the dictionary, selection, scoring, gravity, wild tiles, rain
 timing and game-over logic, printing PASS/FAIL into the page (13 checks).
 
